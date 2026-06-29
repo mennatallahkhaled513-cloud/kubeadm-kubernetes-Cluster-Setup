@@ -1,0 +1,16 @@
+# SSH keys — never commit these
+*.pem
+*.key
+*.crt
+id_rsa*
+id_ed25519*
+
+# kubeconfig — contains cluster credentials
+.kube/
+kubeconfig
+admin.conf
+
+# Temp files
+*.log
+*.tmp
+/tmp/
